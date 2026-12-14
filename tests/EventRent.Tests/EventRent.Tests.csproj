@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.0" />
+    <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="2.1.14" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\EventRent.Orders\EventRent.Orders.csproj" />
+    <ProjectReference Include="..\..\src\EventRent.Billing\EventRent.Billing.csproj" />
+    <ProjectReference Include="..\..\src\EventRent.Fulfillment\EventRent.Fulfillment.csproj" />
+    <ProjectReference Include="..\..\src\EventRent.Orchestration\EventRent.Orchestration.csproj" />
+  </ItemGroup>
+</Project>
